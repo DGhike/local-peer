@@ -1,0 +1,14 @@
+# 本地资料不进仓库
+knowledge/*
+!knowledge/README.md
+
+# 模型权重与本地产物
+*.gguf
+*.bin
+*.safetensors
+*.onnx
+*.log
+
+# 系统杂项
+.DS_Store
+Thumbs.db
